@@ -67,6 +67,7 @@ These commands downloaded a sample video file, made a directory for us to store 
 
 It's now time to access our Plex server on the web for the first time. Open a browser and direct it to:
 > http://<ipaddress>:32400/web
+
 ![image](https://user-images.githubusercontent.com/31197701/191664712-4cb8d543-9183-4ea4-b45f-dda4a6b6ca85.png)
 You are now greeted with this login screen. Choose your favorite auth provider, or sign up with an email / password and get logged in.
 
