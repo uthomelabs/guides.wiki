@@ -49,4 +49,25 @@ Looks like we are golden!
 
 # 3. Map some media files
 
+Since this is a lab, we're just going to put a media folder and a test video file in the tmp directory
+`cd /tmp'
+'wget https://download.blender.org/peach/bigbuckbunny_movies/big_buck_bunny_480p_stereo.avi'
+'mkdir Videos'
+`mv big_buck_bunny_480p_stereo.avi /tmp/Videos`
+`sudo chown -R plex Videos'
+`sudo chgrp -R plex Videos/`
+
+These commands downloaded a sample video file, made a directory for us to store our Videos, moved the file into our new folder, and finally gave permission to this folder to Plex.
+
+It's now time to access our Plex server on the web for the first time. Open a browser and direct it to:
+> http://<ipaddress>:32400/web
+![image](https://user-images.githubusercontent.com/31197701/191664712-4cb8d543-9183-4ea4-b45f-dda4a6b6ca85.png)
+You are now greeted with this login screen. Choose your favorite auth provider, or sign up with an email / password and get logged in.
+
+
+
+
+
+
+
 
