@@ -75,6 +75,7 @@ We will now follow the wizard to finalize our setup:
 
 ![image](https://user-images.githubusercontent.com/31197701/191665182-dcd83c46-65f3-4ea6-a95a-f51189c8bc93.png)
 Here is where you give your server a name. 
+
 _Please note the checkbox to 'allow me access my media outside my home' will utilize UPNP to attempt a port forward on your router_
 
 ![image](https://user-images.githubusercontent.com/31197701/191665314-9d6321ef-5086-4532-beed-7b7f79231e91.png)
