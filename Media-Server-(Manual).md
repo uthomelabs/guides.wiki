@@ -50,9 +50,9 @@ Looks like we are golden!
 # 3. Map some media files
 
 Since this is a lab, we're just going to put a media folder and a test video file in the tmp directory
-`cd /tmp'
+`cd /tmp`
 
-'wget https://download.blender.org/peach/bigbuckbunny_movies/big_buck_bunny_480p_stereo.avi`
+`wget https://download.blender.org/peach/bigbuckbunny_movies/big_buck_bunny_480p_stereo.avi`
 
 `mkdir Videos`
 
