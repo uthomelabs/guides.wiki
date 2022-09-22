@@ -39,4 +39,6 @@ Now we're going to add the Plex repository to our system and add the associated 
 
 Once we have the Plex repo added, it's a matter of simply running a quick `sudo apt-get update` and installing the media server with `sudo apt-get install plexmediaserver`
 
+Let's make sure it's running!
+`sudo systemctl status plexmediaserver`
 
