@@ -4,6 +4,7 @@ This guide will help you get Plex Media Server running in a Linux virtual machin
     2. Install Plex Media Server
     3. Map some media files
 
+# Install a Linux Virtual Machine
 
 For this tutorial, we are going to be using Ubuntu Server running as a Virtual Machine. Start by downloading the Ubuntu ISO: [Ubuntu Server Download](https://ubuntu.com/download/server). 
 
@@ -31,6 +32,8 @@ Login for the first time (using the username you created previously) and get the
 
 Now open your favorite SSH program and SSH to your new server and login.
 
+# Install Plex Media Server
+
 Now we're going to add the Plex repository to our system and add the associated keys:
 
 `echo deb https://downloads.plex.tv/repo/deb public main | sudo tee /etc/apt/sources.list.d/plexmediaserver.list`
@@ -44,5 +47,6 @@ Let's make sure it's running!
 ![image](https://user-images.githubusercontent.com/31197701/191662617-3be9bcd9-8732-4a5d-ad5c-de91aec81425.png)
 Looks like we are golden!
 
+# Map some media files
 
 
