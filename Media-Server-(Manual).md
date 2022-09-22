@@ -51,10 +51,15 @@ Looks like we are golden!
 
 Since this is a lab, we're just going to put a media folder and a test video file in the tmp directory
 `cd /tmp'
+
 'wget https://download.blender.org/peach/bigbuckbunny_movies/big_buck_bunny_480p_stereo.avi`
+
 `mkdir Videos`
+
 `mv big_buck_bunny_480p_stereo.avi /tmp/Videos`
+
 `sudo chown -R plex Videos'
+
 `sudo chgrp -R plex Videos/`
 
 These commands downloaded a sample video file, made a directory for us to store our Videos, moved the file into our new folder, and finally gave permission to this folder to Plex.
