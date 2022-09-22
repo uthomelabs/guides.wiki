@@ -13,4 +13,27 @@ You can use any hypervisor you like for the install, for this example we are goi
 
 ![image](https://user-images.githubusercontent.com/31197701/191659462-8b5a9c4f-77e8-4a86-a176-02c58b378768.png)
 
-Accept the default boot option (Try or Install Ubuntu) and wait for the installer to launch. 
+Accept the default boot option (Try or Install Ubuntu) and wait for the installer to launch. You can select the defaults and hit enter on nearly every step of this process, just remember to create a user when it asks:
+
+![image](https://user-images.githubusercontent.com/31197701/191659929-62e38e88-fb87-4f3f-90fc-699b522f5bea.png)
+
+Also install OpenSSH Server when prompted as it will assist in copy/pasting vs trying to type in your hypervisors' console view.
+
+![image](https://user-images.githubusercontent.com/31197701/191660022-a307c0e9-411a-48fc-aa51-40b26001daf1.png)
+
+Wait for the install to finish (accept the rest of the defaults) and wait for it to prompt you to reboot into your installed system.
+
+Login for the first time (using the username you created previously) and get the IP address it was assigned from DHCP:
+
+> klipper@ubuntu-server-plex:~$ ip addr show
+
+![image](https://user-images.githubusercontent.com/31197701/191661072-053b46b8-0c5d-4979-bc1b-e9bf1bb0cfbb.png)
+
+Now open your favorite SSH program and SSH to your new server and login.
+
+Let's get this system updated:
+
+> klipper@ubuntu-server-plex:~$ sudo apt update && sudo apt upgrade
+
+
+
