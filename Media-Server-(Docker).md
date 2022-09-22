@@ -1,6 +1,6 @@
 This guide will help you get Plex media server running in a docker container. We will look at two ways of doing this:
 1. running a container directly
-2. using a Docker tool called `compose` to manage the setup in a more reproducible way
+2. using a Docker tool called [`compose`](https://docs.docker.com/compose/) to manage the setup in a more reproducible way
 
 We won't be going into the pros and cons of running in Docker vs. other configurations such as bare metal or in a VM and we won't get into much depth on a lot of the specifics of what you can do with Docker (there is a lot to it). For the purposes of this demo we will be using the [official image](https://hub.docker.com/r/plexinc/pms-docker) published by Plex ([source code](https://github.com/plexinc/pms-docker)) though other images do exists that may have differences in features they might provide.
 
@@ -41,7 +41,7 @@ docker rm -f plex
 docker volume rm plex-config
 ```
 
-## Using compose
+## Using compose (preferred)
 
 When we have services that we may want to be able to quickly recreate and easily tweak settings for using Docker one really nice tool is to use docker compose. It allows us to define our entire desired service configuration in a file and bring it up and down at will. It gives us the freedom to not worry about whether the container might be deleted and to freely recreate it if there are problems. To translate the same thing we did above into a docker compose file just create a file named `docker-compose.yml` with the following contents:
 ```yml
