@@ -25,7 +25,7 @@ Wait for the install to finish (accept the rest of the defaults) and wait for it
 
 Login for the first time (using the username you created previously) and get the IP address it was assigned from DHCP:
 
-> $ ip addr show
+> ip addr show
 
 ![image](https://user-images.githubusercontent.com/31197701/191661072-053b46b8-0c5d-4979-bc1b-e9bf1bb0cfbb.png)
 
@@ -33,10 +33,12 @@ Now open your favorite SSH program and SSH to your new server and login.
 
 Let's get this system updated:
 
-> $ sudo apt update && sudo apt upgrade
+> sudo apt update && sudo apt upgrade
 
-Now we're going to add the Plex repository to our system:
+Now we're going to add the Plex repository to our system and add the associated keys:
 
-> echo deb [signed-by=/usr/share/keyrings/plex.gpg] https://downloads.plex.tv/repo/deb public main | sudo tee /etc/apt/sources.list.d/plexmediaserver.list
+> echo deb https://downloads.plex.tv/repo/deb public main | sudo tee /etc/apt/sources.list.d/plexmediaserver.list
+> curl https://downloads.plex.tv/plex-keys/PlexSign.key | sudo apt-key add -
+
 
 
