@@ -71,6 +71,18 @@ It's now time to access our Plex server on the web for the first time. Open a br
 ![image](https://user-images.githubusercontent.com/31197701/191664712-4cb8d543-9183-4ea4-b45f-dda4a6b6ca85.png)
 You are now greeted with this login screen. Choose your favorite auth provider, or sign up with an email / password and get logged in.
 
+We will now follow the wizard to finalize our setup:
+
+![image](https://user-images.githubusercontent.com/31197701/191665182-dcd83c46-65f3-4ea6-a95a-f51189c8bc93.png)
+Here is where you give your server a name. 
+_Please note the checkbox to 'allow me access my media outside my home' will utilize UPNP to attempt a port forward on your router_
+
+![image](https://user-images.githubusercontent.com/31197701/191665314-9d6321ef-5086-4532-beed-7b7f79231e91.png)
+This next screen allows us to find our media files we prepared earlier. 
+
+![image](https://user-images.githubusercontent.com/31197701/191665439-e6731ede-5cde-445b-beb8-9fb90f43085f.png)
+Choose 'Add Library' and browse to that Videos folder we made earlier
+
 
 
 
