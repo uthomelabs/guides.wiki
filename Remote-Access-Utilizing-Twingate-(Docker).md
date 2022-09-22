@@ -8,7 +8,7 @@ What you don't need:
 1. A static IP at home
 2. Any form of dynamic DNS setup
 3. Knowledge of certificates 
-4. VPN configuration files to distribute
+4. VPN configuration files
 5. Forwarding any ports into your home network
 
 # 1. Sign up for Twingate
@@ -18,6 +18,25 @@ Browse out to [Twingate](https://www.twingate.com) and select "Try for Free"
 ![image](https://user-images.githubusercontent.com/31197701/191670697-ed8d3dd8-a3da-434c-911e-ffd4256b9b07.png)
 
 From here, you will need to choose what identity provider you'd like to authenticate against. 
+
+After choosing your identity provider, the wizard will ask you a few marketing-style questions about how you intend to use the project. Proceed through them and on the last step you'll select a name / URL to access your home network.
+
+![image](https://user-images.githubusercontent.com/31197701/191671632-5d786aca-4b1a-49b0-83f3-52c3009b6f53.png)
+
+After this wizard, the main interface will load and you'll be asked to define a network:
+![image](https://user-images.githubusercontent.com/31197701/191671811-53cdc806-1cdc-4ef4-93bd-88b270ac3b5d.png)
+
+![image](https://user-images.githubusercontent.com/31197701/191671875-46d376d8-a66c-4e28-beb6-a0ecb8023146.png)
+
+![image](https://user-images.githubusercontent.com/31197701/191671996-cdfc7f36-1e52-4075-90b5-92fde82e6952.png)
+
+![image](https://user-images.githubusercontent.com/31197701/191672133-2c5e5794-8467-49c4-97dd-935a73f8041a.png)
+
+![image](https://user-images.githubusercontent.com/31197701/191672335-92644fef-b332-4278-a224-20a5e5fad788.png)
+
+
+
+
 
 
 
