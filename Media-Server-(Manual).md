@@ -38,6 +38,7 @@ Let's get this system updated:
 Now we're going to add the Plex repository to our system and add the associated keys:
 
 `echo deb https://downloads.plex.tv/repo/deb public main | sudo tee /etc/apt/sources.list.d/plexmediaserver.list`
+
 `curl https://downloads.plex.tv/plex-keys/PlexSign.key | sudo apt-key add -`
 
 
