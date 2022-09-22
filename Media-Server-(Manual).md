@@ -50,6 +50,7 @@ Looks like we are golden!
 # 3. Map some media files
 
 Since this is a lab, we're just going to put a media folder and a test video file in the tmp directory
+
 `cd /tmp`
 
 `wget https://download.blender.org/peach/bigbuckbunny_movies/big_buck_bunny_480p_stereo.avi`
@@ -58,7 +59,7 @@ Since this is a lab, we're just going to put a media folder and a test video fil
 
 `mv big_buck_bunny_480p_stereo.avi /tmp/Videos`
 
-`sudo chown -R plex Videos'
+`sudo chown -R plex Videos`
 
 `sudo chgrp -R plex Videos/`
 
