@@ -88,7 +88,7 @@ This next screen allows us to find our media files we prepared earlier.
 
 Choose 'Add Library' and browse to that Videos folder we made earlier
 
-
+Finalize the Wizard and you are all set! Browse to your library folder you created and see your video file. 
 
 
 
