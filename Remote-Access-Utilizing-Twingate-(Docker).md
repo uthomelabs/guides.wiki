@@ -34,6 +34,12 @@ After this wizard, the main interface will load and you'll be asked to define a 
 
 ![image](https://user-images.githubusercontent.com/31197701/191672335-92644fef-b332-4278-a224-20a5e5fad788.png)
 
+![image](https://user-images.githubusercontent.com/31197701/191672830-3b2970f3-fbd9-4ac6-a833-2c90ce65c17c.png)
+
+![image](https://user-images.githubusercontent.com/31197701/191673088-ed18f2f2-3ecb-4568-99e6-179ae162db08.png)
+
+
+
 
 
 
