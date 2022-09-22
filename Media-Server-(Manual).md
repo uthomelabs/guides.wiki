@@ -31,15 +31,12 @@ Login for the first time (using the username you created previously) and get the
 
 Now open your favorite SSH program and SSH to your new server and login.
 
-Let's get this system updated:
-
-`sudo apt update && sudo apt upgrade`
-
 Now we're going to add the Plex repository to our system and add the associated keys:
 
 `echo deb https://downloads.plex.tv/repo/deb public main | sudo tee /etc/apt/sources.list.d/plexmediaserver.list`
 
 `curl https://downloads.plex.tv/plex-keys/PlexSign.key | sudo apt-key add -`
 
+Once we have the Plex repo added, it's a matter of simply running a quick `sudo apt-get update` and installing the media server with `sudo apt-get install plexmediaserver`
 
 
