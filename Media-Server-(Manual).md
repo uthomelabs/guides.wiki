@@ -41,4 +41,8 @@ Once we have the Plex repo added, it's a matter of simply running a quick `sudo 
 
 Let's make sure it's running!
 `sudo systemctl status plexmediaserver`
+![image](https://user-images.githubusercontent.com/31197701/191662617-3be9bcd9-8732-4a5d-ad5c-de91aec81425.png)
+Looks like we are golden!
+
+
 
