@@ -7,7 +7,7 @@ This guide will help you get Plex Media Server running in a Linux virtual machin
 
 For this tutorial, we are going to be using Ubuntu Server running as a Virtual Machine. Start by downloading the Ubuntu ISO: [Ubuntu Server Download](https://ubuntu.com/download/server). 
 
-> For the ease of the lab work, an Ubuntu ISO has been uploaded to the ISO repo for you.
+_For the ease of the lab work, an Ubuntu ISO has been uploaded to the ISO repo for you._
 
 You can use any hypervisor you like for the install, for this example we are going to use Proxmox. Your resource needs may vary, but for this example let's start simple with a single core, 2 Gigs of memory, and a 32 GB disk. (Keep in mind, you'll need to have space to store your media files, but this is a simple lab)
 
@@ -25,7 +25,7 @@ Wait for the install to finish (accept the rest of the defaults) and wait for it
 
 Login for the first time (using the username you created previously) and get the IP address it was assigned from DHCP:
 
-> klipper@ubuntu-server-plex:~$ ip addr show
+> $ ip addr show
 
 ![image](https://user-images.githubusercontent.com/31197701/191661072-053b46b8-0c5d-4979-bc1b-e9bf1bb0cfbb.png)
 
@@ -33,7 +33,10 @@ Now open your favorite SSH program and SSH to your new server and login.
 
 Let's get this system updated:
 
-> klipper@ubuntu-server-plex:~$ sudo apt update && sudo apt upgrade
+> $ sudo apt update && sudo apt upgrade
 
+Now we're going to add the Plex repository to our system:
+
+> echo deb [signed-by=/usr/share/keyrings/plex.gpg] https://downloads.plex.tv/repo/deb public main | sudo tee /etc/apt/sources.list.d/plexmediaserver.list
 
 
