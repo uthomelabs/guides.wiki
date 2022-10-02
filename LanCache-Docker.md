@@ -46,13 +46,13 @@ And finally, update `TZ` to your time zone. For example `TZ=America/Denver`
 ### Start the service.
 
 ```
-docker-compose up -d
+docker compose up -d
 ```
 
 ### Stop the service
 
 ```
-docker-compose down
+docker compose down
 ```
 
 ### Point DNS to your LanCache
@@ -82,11 +82,11 @@ User=root
 Group=docker
 WorkingDirectory=/home/ubuntu/lancache
 # Shutdown container (if running) when unit is started
-ExecStartPre=/usr/local/bin/docker-compose -f docker-compose.yml down
+ExecStartPre=/usr/bin/docker compose -f docker-compose.yml down
 # Start container when unit is started
-ExecStart=/usr/local/bin/docker-compose -f docker-compose.yml up
+ExecStart=/usr/bin/docker compose -f docker-compose.yml up
 # Stop container when unit is stopped
-ExecStop=/usr/local/bin/docker-compose -f docker-compose.yml down
+ExecStop=/usr/bin/docker compose -f docker-compose.yml down
 
 [Install]
 WantedBy=multi-user.target
