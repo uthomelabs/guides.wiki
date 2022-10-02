@@ -80,7 +80,7 @@ After=docker.service
 Restart=always
 User=root
 Group=docker
-WorkingDirectory=/home/ubuntu/lancache/lancache
+WorkingDirectory=/home/ubuntu/lancache
 # Shutdown container (if running) when unit is started
 ExecStartPre=/usr/local/bin/docker-compose -f docker-compose.yml down
 # Start container when unit is started
@@ -111,7 +111,7 @@ service lancache start
 Launch steam and start downloading a game. Now get back onto your LanCache and start `tail`ing the log
 
 ```
-tail -f ~/lancache/lancache/lancache/logs/access.log
+tail -f ~/lancache/lancache/logs/access.log
 ```
 
 You should see a bunch of requests hitting it with `"MISS"`.
