@@ -10,7 +10,7 @@ All you need is a linux computer, linux virtual machine, or anything that can ru
 
 ## Installation
 
-So go get [Docker](https://www.docker.com/) and [Docker Compose](https://www.docker.com/) installed and let's get started.
+So go get [Docker](https://www.docker.com/) and [Docker Compose](https://docs.docker.com/compose/install/) installed and let's get started.
 
 ### Static IP
 
