@@ -1,6 +1,6 @@
 Ever wish you could just cache your games? Rather than waiting for them to download from the internet every time you reinstall? Well now you can! Steam and many others are awesome and allow caching of the game content.
 
-# LanCache boi!
+# LanCache time!
 
 This guide will help you get a LanCache(https://lancache.net/) up and running on your network. With LanCache, you can cache all your steam, epic, etc games! It doesn't work with all of them, but it does with all the major players! It will even cache Windows updates!
 
