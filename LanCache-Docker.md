@@ -39,7 +39,7 @@ Change the `UPSTREAM_DNS` if you don't want to use the default google 8.8.8.8 IP
 
 If your base storage drive is large enough, you can leave `CACHE_ROOT` alone. Otherwise, point it to a mount that is large enough to hold all the cached files. Or mount your large storage drive at the default location of `./lancache`
 
-Update `CACHE_DISK_SIZE` to slightly less than the amount of storage you have available for `CACHE_ROOT`. If you allocate more space, make sure you update this! You also have to destroy the docker container and rebuild it. Or running `docker compose pull` should also do the trick. But don't worry, your cache should stick around. See [https://lancache.net/docs/upgrading/](https://lancache.net/docs/upgrading/)
+Update `CACHE_DISK_SIZE` to slightly less than the amount of storage you have available for `CACHE_ROOT`. If you allocate more space, make sure you update this! You also have to destroy the docker container and rebuild it. I believe running `docker-compose down --rmi all --remove-orphans` will work. And the next time you bring it up, it will re-download all your images. Or running `docker compose pull` might also do the trick. But don't worry, your cache should stick around. See [https://lancache.net/docs/upgrading/](https://lancache.net/docs/upgrading/)
 
 And finally, update `TZ` to your time zone. For example `TZ=America/Denver`
 
