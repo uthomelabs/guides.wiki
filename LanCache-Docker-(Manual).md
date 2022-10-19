@@ -1,4 +1,4 @@
-Ever wish you could just cache your games? Rather than waiting for them to download from the internet every time you reinstall? Well now you can! Steam and many others are awesome and allow caching of the game content.
+Ever wish you could just cache your games? Rather than waiting for them to download from the internet every time you reinstall? Well now you can! Steam and many others are awesome and allow caching of the game content. Read through this guide, but if you want a slightly automated script guide can be found [here](https://github.com/uthomelabs/guides/wiki/Lancache-Docker-(Ansible))
 
 # LanCache time!
 
