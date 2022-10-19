@@ -6,3 +6,4 @@ SAINTCON 2022 Lab Guides
   - [[Remote Access Utilizing Twingate-(Docker)]]
 * Game Caching
   - [[LanCache-Docker-(Manual)]]
+  - [[LanCache-Docker-(Ansible)]]
