@@ -8,6 +8,8 @@ It is super simple to setup. All the documentation can be found at https://lanca
 
 All you need is a linux computer, linux virtual machine, or anything that can run a docker container. And enough storage space for your caching needs.
 
+I recommend mounting your large storage drive to the path that `CACHE_ROOT` points to (more on that later). I use a hypervisor with a storage mount located on my NAS. The storage drive is made using LVM so I can easily expand it as much as I need.
+
 ## Installation
 
 So go get [Docker](https://www.docker.com/) and [Docker Compose](https://docs.docker.com/compose/install/) installed and let's get started.
