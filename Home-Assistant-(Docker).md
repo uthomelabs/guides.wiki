@@ -1,4 +1,4 @@
-The following instructions assume you have a host ready to run docker containers. Please see: 
+The following instructions assume you have a host ready to run docker containers. Please see: https://docs.docker.com/get-docker/ for instructions on setting up your docker host.
 
 Installation with Docker is pretty straight-forward. Adjust the following command so that:
 
