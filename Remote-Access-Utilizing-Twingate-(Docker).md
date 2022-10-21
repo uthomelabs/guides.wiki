@@ -11,6 +11,8 @@ What you don't need:
 4. VPN configuration files
 5. Forwarding any ports into your home network
 
+** Folks that are using an ISP that utilizes CGNAT (Starlink users, looking at you) this is a FANTASTIC option to get access to your home network
+
 # 1. Sign up for Twingate
 
 Browse out to [Twingate](https://www.twingate.com) and select "Try for Free"
@@ -25,20 +27,35 @@ After choosing your identity provider, the wizard will ask you a few marketing-s
 
 After this wizard, the main interface will load and you'll be asked to define a network:
 ![image](https://user-images.githubusercontent.com/31197701/191671811-53cdc806-1cdc-4ef4-93bd-88b270ac3b5d.png)
+Choose your network type (Azure, AWS, etc.) For this example we are going to choose on-prem.
 
 ![image](https://user-images.githubusercontent.com/31197701/191671875-46d376d8-a66c-4e28-beb6-a0ecb8023146.png)
 
+Once you choose on-prem, you'll see two connectors (for redundancy) that we need to deploy:
+
 ![image](https://user-images.githubusercontent.com/31197701/191671996-cdfc7f36-1e52-4075-90b5-92fde82e6952.png)
+
+There are several options here, but we're going to go with docker:
 
 ![image](https://user-images.githubusercontent.com/31197701/191672133-2c5e5794-8467-49c4-97dd-935a73f8041a.png)
 
+After you choose docker, you'll click generate tokens. Please protect these as they are the connectors into your new environment. For your convenience, the docker command is generated for you:
+
 ![image](https://user-images.githubusercontent.com/31197701/191672335-92644fef-b332-4278-a224-20a5e5fad788.png)
+
+If all goes well, the connector light will light up indicating everything is connected:
 
 ![image](https://user-images.githubusercontent.com/31197701/191672830-3b2970f3-fbd9-4ac6-a833-2c90ce65c17c.png)
 
 ![image](https://user-images.githubusercontent.com/31197701/191673088-ed18f2f2-3ecb-4568-99e6-179ae162db08.png)
 
 ![image](https://user-images.githubusercontent.com/31197701/191673354-4f8baf2c-d429-4e87-83ad-e2473d407e4b.png)
+
+Now it is time to define a resource. Remember, be specific here as the whole idea behind SASE is to be specific in what we give access to. Sure, you can do the whole network, but if you JUST want access to Home Assistant; limit down to the host and IP of Home Assistant.
+
+
+
+
 
 ![image](https://user-images.githubusercontent.com/31197701/191673634-c443bdfd-c9d0-4d0c-b9e7-e135b236659d.png)
 
