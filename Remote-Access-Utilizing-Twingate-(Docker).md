@@ -47,19 +47,25 @@ If all goes well, the connector light will light up indicating everything is con
 
 ![image](https://user-images.githubusercontent.com/31197701/191672830-3b2970f3-fbd9-4ac6-a833-2c90ce65c17c.png)
 
-![image](https://user-images.githubusercontent.com/31197701/191673088-ed18f2f2-3ecb-4568-99e6-179ae162db08.png)
+Now it is time to define a resource. Remember, be specific here as the whole idea behind SASE is to be specific in what we give access to. Sure, you can do the whole network, but if you JUST want access to Home Assistant; limit down to the host and IP of Home Assistant.
 
 ![image](https://user-images.githubusercontent.com/31197701/191673354-4f8baf2c-d429-4e87-83ad-e2473d407e4b.png)
 
-Now it is time to define a resource. Remember, be specific here as the whole idea behind SASE is to be specific in what we give access to. Sure, you can do the whole network, but if you JUST want access to Home Assistant; limit down to the host and IP of Home Assistant.
+Limiting just down to Home Assistant:
 
+![image](https://user-images.githubusercontent.com/31197701/191673088-ed18f2f2-3ecb-4568-99e6-179ae162db08.png)
 
+Now, let's define the users that are allowed to access this resource:
 
+![image](https://user-images.githubusercontent.com/31197701/191673456-a414b352-17a5-4d3b-86a7-9c7d9a947ad4.png)
 
+Here, you define the users or groups that will have access to this resource:
 
 ![image](https://user-images.githubusercontent.com/31197701/191673634-c443bdfd-c9d0-4d0c-b9e7-e135b236659d.png)
 
-![image](https://user-images.githubusercontent.com/31197701/191673456-a414b352-17a5-4d3b-86a7-9c7d9a947ad4.png)
+Once this is done, you are now free to test your resource.
+
+
 
 
 
