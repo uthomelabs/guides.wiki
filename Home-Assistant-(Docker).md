@@ -17,8 +17,7 @@ Installation with Docker is pretty straight-forward. Adjust the following comman
 
 If you prefer to use docker compose:
 
-> 
-***
+```
 version: '3'
 services:
   homeassistant:
@@ -30,5 +29,5 @@ services:
     restart: unless-stopped
     privileged: true
     network_mode: host
-
+```
 Once the Home Assistant Container is running Home Assistant should be accessible using `http://<host>:8123` (replace with the hostname or IP of the system). You can continue with onboarding.
