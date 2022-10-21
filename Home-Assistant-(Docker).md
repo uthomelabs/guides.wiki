@@ -1,4 +1,4 @@
-
+The following instructions assume you have a host ready to run docker containers. Please see: 
 
 Installation with Docker is pretty straight-forward. Adjust the following command so that:
 
