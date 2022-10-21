@@ -17,7 +17,9 @@ Installation with Docker is pretty straight-forward. Adjust the following comman
 
 If you prefer to use docker compose:
 
->version: '3'
+> 
+***
+version: '3'
 services:
   homeassistant:
     container_name: homeassistant
