@@ -6,7 +6,8 @@ Installation with Docker is pretty straight-forward. Adjust the following comman
 
     MY_TIME_ZONE is a [tz database name](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones), like TZ=America/Los_Angeles
 
->docker run -d \
+```
+docker run -d \
   --name homeassistant \
   --privileged \
   --restart=unless-stopped \
@@ -14,7 +15,7 @@ Installation with Docker is pretty straight-forward. Adjust the following comman
   -v /PATH_TO_YOUR_CONFIG:/config \
   --network=host \
   ghcr.io/home-assistant/home-assistant:stable
-
+```
 If you prefer to use docker compose:
 
 ```
