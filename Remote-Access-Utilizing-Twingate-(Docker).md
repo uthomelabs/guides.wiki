@@ -65,9 +65,15 @@ Here, you define the users or groups that will have access to this resource:
 
 Once this is done, you are now free to test your resource. You will need to download the Twingate agent for whatever device you want to connect from. https://www.twingate.com/download/
 
+![twingate-join](https://user-images.githubusercontent.com/31197701/206831661-b6746f29-e28c-468e-99e9-2afe5498fe55.png)
+
 Once you run through the installer, you will need to authenticate your client to your Twingate environment. You defined this earlier in this guide.
 
+![twingate-2idp](https://user-images.githubusercontent.com/31197701/206831669-411f537d-1503-46cd-9f80-3ffc9cb1a105.png)
+
 Once you authenticate with your chosen IDP, Twingate will be open / running and you are free to test your resource.
+
+![authd-to-twingate](https://user-images.githubusercontent.com/31197701/206831687-f4744fc7-266f-4262-b41d-e5c52af50162.png)
 
 
 
