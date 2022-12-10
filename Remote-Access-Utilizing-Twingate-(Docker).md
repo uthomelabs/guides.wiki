@@ -69,7 +69,7 @@ Once this is done, you are now free to test your resource. You will need to down
 
 Once you run through the installer, you will need to authenticate your client to your Twingate environment. You defined this earlier in this guide.
 
-![twingate-2idp](https://user-images.githubusercontent.com/31197701/206831669-411f537d-1503-46cd-9f80-3ffc9cb1a105.png)
+![auth2idp-2](https://user-images.githubusercontent.com/31197701/206831722-0c9af0ef-3637-4535-b7a6-d0033292f046.png)
 
 Once you authenticate with your chosen IDP, Twingate will be open / running and you are free to test your resource.
 
