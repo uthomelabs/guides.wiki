@@ -61,3 +61,13 @@ You now can browse around the various features of runZero. Start with the summar
 
 ![image](https://user-images.githubusercontent.com/31197701/206979081-7e1721df-6ec1-4bbd-a791-1e0384d169ac.png)
 
+The real power comes when we are trying to identify / correlate information across the entire enterprise.  Let's say, for example, we want to see everywhere TLS 1.1 was detected. Select `Inventory -> Assets`
+
+![image](https://user-images.githubusercontent.com/31197701/206979677-f8d51bfa-5cf2-4980-bb4c-6f564a1f10d3.png)
+
+In the search window, you can now type: `attribute:"tls.stack" and tls.stack:="openssl=1.1"`
+
+![image](https://user-images.githubusercontent.com/31197701/206979838-bce4d917-5fa0-479b-8430-fb569863e8cc.png)
+
+Look how quickly you can instantly gain valuable insight into the services / protocols running on your network. Next time a vuln drops for a certain library / piece of software...you will be MUCH better prepared to triage its impact. 
+
