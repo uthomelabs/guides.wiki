@@ -56,4 +56,7 @@ In the WebUI, browse to `Tasks -> Scheduled` From here, you can configure your f
 
 After selecting your options, the default 'ok' is to kick off the scan. Go ahead and do so, and wait about 5 minutes or so. 
 
+### Using runZero
+You now can browse around the various features of runZero. Start with the summary screen, and then drill down in areas that interest you. As the scanner scans the network on the cadence you set, new devices that have been introduced will be added to your web portal.
+
 
