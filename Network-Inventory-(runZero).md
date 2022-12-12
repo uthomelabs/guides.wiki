@@ -59,4 +59,5 @@ After selecting your options, the default 'ok' is to kick off the scan. Go ahead
 ### Using runZero
 You now can browse around the various features of runZero. Start with the summary screen, and then drill down in areas that interest you. As the scanner scans the network on the cadence you set, new devices that have been introduced will be added to your web portal.
 
+![image](https://user-images.githubusercontent.com/31197701/206979081-7e1721df-6ec1-4bbd-a791-1e0384d169ac.png)
 
