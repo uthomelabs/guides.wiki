@@ -6,9 +6,13 @@ We are going to use a could-based tool called runZero (Formally rumble.run). (Th
 ## Getting Started
 ### Requirements
 1. A Linux box (or container)
+     * LXC is great for this
+     * 1 CPU Core
+     * 512MB of ram
+     * Install chromium so you can get screenshots of the web portals it finds
 2. A runZero account
 
-### Make your runZero account
+### Make your runZero account and deploy the explorer
 
 Head out to https://www.runzero.com/try/signup/ and get signed up. Once you sign up for the free-tier and get logged in, on the left hand side there is an option for "Deploy -> Deploy explorers"
 
@@ -18,11 +22,29 @@ You can choose whatever OS you like here, but this guide is going to do it on Li
 
 ![rumble_deploy_exporer](https://user-images.githubusercontent.com/31197701/206968357-f17e4d83-945f-4807-82b1-41156cfb0cff.png)
 
-Choose your options, and then wget the .bin file listed in the middle section. Be careful, this download URL is customized for your implementation.  Once you get the .bin file downloaded, perform the steps line by line as instructed in the above screenshot. Please note, you may need to resolve some dependencies (installing curl or wget for example). That is easily accomplished by:
+Choose your options, and then wget the .bin file listed in the middle section. Be careful, this download URL is customized for your implementation.  Once you get the .bin file downloaded, perform the steps as instructed. Please note, you may need to resolve some dependencies (installing curl or wget for example). That is easily accomplished by:
 
 `sudo apt-get install <package>`
 
+```
+sudo wget <url>  
+sudo chmod u+x <bin file you downloaded>  
+./ <bin file you downloaded>
+```
 
+Once the installation completes, you'll be greeted with some ASCII art that shows the runZero log, a well as what instance it has connected to. 
 
+You can verify the installation by browsing to `Deploy -> Registered Explorers`
+![image](https://user-images.githubusercontent.com/31197701/206970728-904d9bf7-e112-445f-b67a-ce9d6c8522cd.png)
+
+Now with your explorer deployed, you are ready for your first scan. 
+
+### Performing your first scan
+
+In the WebUI, browse to `Tasks -> Scheduled` From here, you can configure your first standard scan. The defaults are good enough for now (you can tweak them later) but go ahead and deploy a scan for the local subnet and feel free to make it recurring on whatever cadence you like.
+
+![image](https://user-images.githubusercontent.com/31197701/206971334-40623f4b-6168-458a-9b2f-2a27f76e5d3b.png)
+
+After selecting your options, the default 'ok' is to kick off the scan. Go ahead and do so, and wait about 5 minutes or so. 
 
 
