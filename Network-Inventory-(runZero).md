@@ -9,7 +9,7 @@ We are going to use a could-based tool called runZero (Formally rumble.run). (Th
      * LXC is great for this
      * 1 CPU Core
      * 512MB of ram
-     * Install chromium so you can get screenshots of the web portals it finds
+     * Install chrome so you can get screenshots of the web portals it finds
 2. A runZero account
 
 ### Make your runZero account and deploy the explorer
@@ -25,6 +25,15 @@ You can choose whatever OS you like here, but this guide is going to do it on Li
 Choose your options, and then wget the .bin file listed in the middle section. Be careful, this download URL is customized for your implementation.  Once you get the .bin file downloaded, perform the steps as instructed. Please note, you may need to resolve some dependencies (installing curl or wget for example). That is easily accomplished by:
 
 `sudo apt-get install <package>`
+
+Let's get chrome installed so we get screenshots of web pages being hosted on our local network
+
+```
+sudo wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+sudo dpkg -i google-chrome-stable_current_amd64.deb
+```
+
+Now that chrome is installed, we can get runZero setup
 
 ```
 sudo wget <url>  
