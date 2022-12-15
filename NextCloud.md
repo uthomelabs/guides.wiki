@@ -135,6 +135,16 @@ Once everything is up and running you should be able to access it on the `host:p
 </p>
 
 ### Note on non-localhost access
+## Option A
+You can get the currently configured hosts with:
+```
+docker exec --user www-data nextcloud php occ config:system:get trusted_domains
+```
+And you can add an entry with: (where $index is +1 the value returned in the previous command and $url is the host/IP/etc. you'd like to add
+```
+docker exec --user www-data nextcloud php occ config:system:set trusted_domains $index --value=$url
+```
+## Option B
 If you are accessing NextCloud via a proxy/domain or anything other than `localhost` then you'll need to edit a configuration file to "trust" the domain(s). Just edit the `config.php` file for it:
 ```sh
 vim nextcloud/data/config/config.php
