@@ -83,4 +83,53 @@ services:
 Now go ahead and bring up the services:
 ```sh
 $ docker compose up -d
+docker compose up -d
+[+] Running 30/30
+ ⠿ nextcloud Pulled                                                                                                                34.7s
+   ⠿ 025c56f98b67 Pull complete                                                                                                     8.4s
+   ⠿ db4ab4019a6f Pull complete                                                                                                     8.5s
+   ⠿ 19c3d46c565a Pull complete                                                                                                    14.4s
+   ⠿ 7d52c3b9728a Pull complete                                                                                                    14.7s
+... snip ...
+   ⠿ a6c355316dd8 Pull complete                                                                                                    21.6s
+   ⠿ 1b84524cf1cb Pull complete                                                                                                    32.7s
+   ⠿ dc6f0e9987bc Pull complete                                                                                                    32.8s
+   ⠿ 4f331917b1fa Pull complete                                                                                                    33.9s
+ ⠿ nextcloud-mariadb Pulled                                                                                                        27.6s
+   ⠿ 6e3729cf69e0 Pull complete                                                                                                    17.9s
+   ⠿ 0b2128efbd85 Pull complete                                                                                                    18.1s
+   ⠿ 94c8eab958ce Pull complete                                                                                                    19.2s
+   ⠿ 73cc9c81ae7f Pull complete                                                                                                    19.4s
+   ⠿ 20bcac65cb84 Pull complete                                                                                                    19.5s
+   ⠿ c4a9b64b12f6 Pull complete                                                                                                    26.3s
+   ⠿ 890f8c45a000 Pull complete                                                                                                    26.6s
+   ⠿ 97533be58132 Pull complete                                                                                                    26.7s
+[+] Running 2/2
+ ⠿ Container nextcloud-mariadb  Started                                                                                             2.8s
+ ⠿ Container nextcloud          Started                                                                                             2.3s
 ```
+It takes a little while to actually spin everything up so you might need to give it a few minutes. You can see the processes up and running like this:
+```sh
+$ docker compose ps
+      Name                     Command                  State                   Ports
+--------------------------------------------------------------------------------------------------
+nextcloud           /entrypoint.sh apache2-for ...   Up             0.0.0.0:8080->80/tcp
+nextcloud-mariadb   docker-entrypoint.sh --tra ...   Up             3306/tcp
+```
+If you want to watch the logs for the `nextcloud` container to see when it's ready you can do so by just running:
+```sh
+$ docker compose logs -f nextcloud
+Attaching to nextcloud
+nextcloud            | Initializing nextcloud 25.0.2.3 ...
+nextcloud            | New nextcloud instance
+nextcloud            | Installing with MySQL database
+nextcloud            | Starting nextcloud installation
+nextcloud            | Nextcloud was successfully installed
+nextcloud            | Initializing finished
+```
+
+## Accessing the service
+Once everything is up and running you should be able to access it on the `host:port` that it's running on. In the case of running it exactly as above on your own machine you would pull up [http://localhost:8080](http://localhost:8080) in your web browser. If all has gone well and the `nextcloud` container is finished installing everything you should see a sign-on screen like this:
+<p align="center">
+  <img width="459" alt="Screen Shot 2022-12-15 at 12 23 55 AM" src="https://user-images.githubusercontent.com/1640672/207805441-93c9558e-c44b-40df-888f-271dd2850bbc.png">
+</p>
