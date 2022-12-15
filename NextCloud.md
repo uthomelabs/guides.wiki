@@ -134,6 +134,8 @@ Once everything is up and running you should be able to access it on the `host:p
   <img width="459" alt="Screen Shot 2022-12-15 at 12 23 55 AM" src="https://user-images.githubusercontent.com/1640672/207805441-93c9558e-c44b-40df-888f-271dd2850bbc.png">
 </p>
 
+You can now copy that `admin` user password you generated (try `cat nextcloud/secrets/admin.secret` and copy that) and use those credentials to log into NextCloud and configure it how you like!
+
 ### Note on non-localhost access
 If you are accessing NextCloud via a proxy/domain or anything other than `localhost` then you'll need to allow whatever IP/domain you're using to access it
 
