@@ -27,7 +27,7 @@ mkdir -p nextcloud/{dbdata,data,secrets}
 pwgen -snc 30 1 > nextcloud/secrets/db_root.secret
 pwgen -snc 30 1 > nextcloud/secrets/db_nc.secret
 pwgen -snc 30 1 > nextcloud/secrets/admin.secret
-chmod -R 600 nextcloud/secrets
+chmod 600 nextcloud/secrets/*
 
 vim docker-compose.yml  # or another editor if you prefer :D
 ```
