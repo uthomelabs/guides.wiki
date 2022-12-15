@@ -1,4 +1,4 @@
-SAINTCON 2022 Lab Guides
+Lab Guides
 * Media Server
   - [[Media-Server-(Docker)]]
   - [[Media-Server-(Manual)]]
@@ -10,3 +10,6 @@ SAINTCON 2022 Lab Guides
 * Game Caching
   - [[LanCache-Docker-(Manual)]]
   - [[LanCache-Docker-(Ansible)]]
+* Self-hosted Alternatives
+  - [[Bitwarden]]
+  - [[NextCloud]]
