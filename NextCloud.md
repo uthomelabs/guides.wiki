@@ -133,3 +133,29 @@ Once everything is up and running you should be able to access it on the `host:p
 <p align="center">
   <img width="459" alt="Screen Shot 2022-12-15 at 12 23 55 AM" src="https://user-images.githubusercontent.com/1640672/207805441-93c9558e-c44b-40df-888f-271dd2850bbc.png">
 </p>
+
+### Note on non-localhost access
+If you are accessing NextCloud via a proxy/domain or anything other than `localhost` then you'll need to edit a configuration file to "trust" the domain(s). Just edit the `config.php` file for it:
+```sh
+vim nextcloud/data/config/config.php
+```
+and update the `trusted_domains` array to include the IP/domain name you're using. The default looks like:
+```php
+...
+  'trusted_domains' => 
+  array (
+    0 => 'localhost',
+  ),
+...
+```
+and you should add another array value or replace that one accordingly:
+```php
+...
+  'trusted_domains' => 
+  array (
+    0 => 'localhost',
+    1 => 'nextcloud.mydomain.com',
+    2 => '10.10.10.25',
+  ),
+...
+```
