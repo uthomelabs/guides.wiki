@@ -50,4 +50,4 @@ services:
     restart: "unless-stopped"
 ```
 
-Once the Home Assistant Container is running Home Assistant should be accessible using `http://<host>:8123` (replace with the hostname or IP of the system). You can continue with onboarding.
+Once the Home Assistant container is running Home Assistant should be accessible using `http://<host>:8123` (replace with the hostname or IP of the system). You can continue with onboarding.
