@@ -7,7 +7,7 @@ Lab Guides
   - [[Home Assistant-(Docker)]]
 * Remote access utilizing SASE / Zero Trust
   - [[Remote Access Utilizing Twingate-(Docker)]]
-  - [[Cloudflare-Zero-Trust]]
+  - [[Cloudflare Zero Trust]]
 * Game Caching
   - [[LanCache-Docker-(Manual)]]
   - [[LanCache-Docker-(Ansible)]]
