@@ -23,5 +23,5 @@ In order to secure access to your service(s) while allowing public access you ma
 
 Some of the easiest ways to get started will be documented in this wiki. Here are a couple links to some good options:
 
-* [Cloudflare Zero Trust]()
+* [Cloudflare Zero Trust](https://github.com/uthomelabs/guides/wiki/Cloudflare-Zero-Trust)
 * [Twingate](https://github.com/uthomelabs/guides/wiki/Remote-Access-Utilizing-Twingate-%28Docker%29)
