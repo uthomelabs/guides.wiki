@@ -5,7 +5,7 @@ Lab Guides
 * Home Automation
   - [[Home Assistant-(Manual)]]
   - [[Home Assistant-(Docker)]]
-* Remote access utilizing SASE / Zero Trust
+* [[Non-local Access to Self hosted Services]] utilizing SASE / Zero Trust
   - [[Remote Access Utilizing Twingate-(Docker)]]
   - [[Cloudflare Zero Trust]]
 * Game Caching
