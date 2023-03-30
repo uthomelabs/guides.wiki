@@ -32,3 +32,9 @@ services:
       - "<CLOUDFLARE TOKEN>"
     restart: "on-failure"
 ```
+
+With all of that in place go ahead and bring up the service:
+
+```sh
+docker compose up -d
+```
