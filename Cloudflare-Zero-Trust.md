@@ -13,6 +13,9 @@ To get started you will need to first need to get a token from Cloudflare. To do
 
 ![Cloudflare Create Tunnel](https://user-images.githubusercontent.com/1640672/228775478-303ef8ea-f75a-4160-8d34-b3665b06bad6.png)
 
+In the box give it a name such as `My Services` or the name of the server you are running it on and then click `Next`. Once you've done that go ahead and click the button for `Docker` instructions. Make sure you copy the token that it gives you the command it shows. You certainly _can_ run the container just as they show without using Docker Compose but we're going to have you do it using Compose so that it can be saved to a file and the container can be recreated/updated easily at will.
+
+![Cloudflare Docker Token](https://user-images.githubusercontent.com/1640672/228777810-7c5e19d9-cb44-4f2d-9ae5-e291af8ea1a2.png)
 
 Once you have a token you need to add the following to your `docker-compose.yml` file:
 
