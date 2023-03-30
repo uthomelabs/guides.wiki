@@ -63,6 +63,6 @@ With that in place, click `Next` at the bottom to go to the final configuration 
 
 For this part we'll assume you have a service set up in your `docker-compose.yml` already that is up and running. Other lab guides can help you get services running that you may be interested in but let's use an example of having a [Bitwarden](https://github.com/uthomelabs/guides/wiki/Bitwarden) service running. If I wanted to expose this service to the Internet all I need to do now is map a public hostname to the internal service relative to where the Cloudflare tunnel is running on my network. Choose a useful subdomain, select the domain from the dropdown, and then tell it where to proxy to on your internal network.
 
-![Cloudflare Hostname](https://user-images.githubusercontent.com/1640672/228981421-962bb9b1-7519-4314-9491-f9bbaae9b0bf.png)
+![Cloudflare Hostname](https://user-images.githubusercontent.com/1640672/228987492-a713dba1-78f8-47f6-bdcf-ae8a8e573ebf.png)
 
 Click `Save tunnel` to save it and if all goes well you should now be able to access your service publicly with some automatic safeguards built in. Cloudflare will shield your service from DoS/DDoS attacks and has free WAF protection that covers at least the most common attack types.
